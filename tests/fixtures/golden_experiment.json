@@ -1,0 +1,58 @@
+{
+ "baseline": {
+  "fold_count": 16,
+  "gross_return": 0.276647,
+  "max_drawdown": -0.090865,
+  "n_obs": 504,
+  "net_return": 0.244704,
+  "sharpe": 1.520997,
+  "total_costs": 0.050609,
+  "trade_count": 68,
+  "win_rate": 0.540918
+ },
+ "challenger": {
+  "fold_count": 16,
+  "gross_return": 0.345432,
+  "max_drawdown": -0.087016,
+  "n_obs": 504,
+  "net_return": 0.303893,
+  "sharpe": 1.920966,
+  "total_costs": 0.062655,
+  "trade_count": 90,
+  "win_rate": 0.538922
+ },
+ "criteria": {
+  "corrected_p_value": true,
+  "cost_robust": true,
+  "drawdown_not_worse": true,
+  "net_return_positive": true,
+  "oos_not_negative": true,
+  "quarter_concentration": true,
+  "sharpe_improvement": true
+ },
+ "decision": "SUPPORTED",
+ "experiment_id": "EXP-42d71349fdb8",
+ "oos": {
+  "baseline": {
+   "n_obs": 261,
+   "net_return": 0.082339,
+   "trade_count": 42
+  },
+  "challenger": {
+   "n_obs": 261,
+   "net_return": 0.18892,
+   "trade_count": 54
+  }
+ },
+ "preregistration_hash": "42d71349fdb8227a1621f89163144035bb49b6013ce0cab68592328d0badc7f6",
+ "promotion_outcome": {
+  "candidate_state_after_run": "VALIDATED",
+  "decision_acceptable": true
+ },
+ "statistics": {
+  "adjusted_p": 0.009901,
+  "family_size": 1,
+  "permutation_p": 0.009901
+ },
+ "sufficiency_ok": true
+}

@@ -1,0 +1,14 @@
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data_cache/
+data/
+logs/
+reports/
+exports/
+.env
+apex_home/
+apex_home_*/
